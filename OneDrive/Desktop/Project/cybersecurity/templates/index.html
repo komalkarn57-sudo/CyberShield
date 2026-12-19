@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberShield | Smart Log Analyzer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="background-shape shape1"></div>
+    <div class="background-shape shape2"></div>
+    <div class="background-shape shape3"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </span>
+
+            Cyber<span>Shield</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="active">Home</a>
+            <a href="#analyzer">Analyzer</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            Security Center
+        </div>
+
+        <button class="menu-button" id="menuButton"
+                aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <div class="badge">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    SMART SECURITY. SIMPLE INSIGHTS.
+                </div>
+
+                <h1>
+                    Detect threats.<br>
+                    <span class="gradient-text">Protect your world.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Turn complex server logs into clear security insights.
+                    Discover suspicious login attempts, identify unusual
+                    activity, and understand your system with a beautiful,
+                    intelligent log analysis dashboard.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#analyzer" class="button button-primary">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        Analyze Logs
+                    </a>
+
+                    <a href="#features" class="button button-secondary">
+                        Explore Features
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+                <div class="hero-benefits">
+
+                    <div class="benefit">
+                        <span class="benefit-icon green">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </span>
+
+                        <div>
+                            <strong>Smart Detection</strong>
+                            <small>Identify unusual patterns</small>
+                        </div>
+                    </div>
+
+                    <div class="benefit">
+                        <span class="benefit-icon purple">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </span>
+
+                        <div>
+                            <strong>Visual Reports</strong>
+                            <small>Understand your data</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- GRAPHIC ILLUSTRATION -->
+            <div class="hero-visual">
+
+                <div class="illustration-bg"></div>
+
+                <div class="floating-card network-card">
+                    <div class="small-card-icon purple">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+
+                    <div>
+                        <small>Network Activity</small>
+                        <strong>IP Monitoring</strong>
+                    </div>
+
+                    <span class="live-dot"></span>
+                </div>
+
+                <div class="security-illustration">
+
+                    <div class="shield-graphic">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <i class="fa-solid fa-check shield-check"></i>
+                    </div>
+
+                    <div class="monitor">
+
+                        <div class="monitor-header">
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <span>Security Dashboard</span>
+
+                            <i class="fa-solid fa-ellipsis"></i>
+                        </div>
+
+                        <div class="monitor-content">
+
+                            <aside class="mini-sidebar">
+                                <i class="fa-solid fa-house"></i>
+                                <i class="fa-solid fa-shield"></i>
+                                <i class="fa-solid fa-chart-column"></i>
+                                <i class="fa-solid fa-gear"></i>
+                            </aside>
+
+                            <div class="mini-dashboard">
+
+                                <h4>Security Overview</h4>
+
+                                <div class="mini-stats">
+                                    <div>
+                                        <i class="fa-solid fa-shield green-text"></i>
+                                        <strong>Logs</strong>
+                                        <span>Analyzed</span>
+                                    </div>
+
+                                    <div>
+                                        <i class="fa-solid fa-bolt purple-text"></i>
+                                        <strong>Alerts</strong>
+                                        <span>Monitored</span>
+                                    </div>
+                                </div>
+
+                                <div class="mini-chart">
+                                    <div class="chart-bars">
+                                        <span style="height:35%"></span>
+                                        <span style="height:65%"></span>
+                                        <span style="height:45%"></span>
+                                        <span style="height:80%"></span>
+                                        <span style="height:55%"></span>
+                                        <span style="height:95%"></span>
+                                        <span style="height:70%"></span>
+                                    </div>
+                                </div>
+
+                                <div class="mini-lines">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="magnifier">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <i class="fa-solid fa-shield-halved magnifier-shield"></i>
+                    </div>
+
+                    <div class="floating-lock">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+
+                    <span class="sparkle sparkle1">✦</span>
+                    <span class="sparkle sparkle2">✧</span>
+                    <span class="sparkle sparkle3">✦</span>
+
+                </div>
+
+                <div class="floating-card alert-card">
+                    <span class="alert-icon">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                    </span>
+
+                    <div>
+                        <strong>Security Insights</strong>
+                        <small>Review suspicious activity</small>
+                    </div>
+                </div>
+
+                <p class="illustration-caption">
+                    <i class="fa-solid fa-leaf"></i>
+                    Security starts with awareness.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ANALYZER -->
+        <section class="analyzer-section container" id="analyzer">
+
+            <div class="section-heading">
+                <span class="section-label">YOUR SECURITY WORKSPACE</span>
+
+                <h2>
+                    Let's inspect your
+                    <span class="gradient-text">logs.</span>
+                </h2>
+
+                <p>
+                    Upload a log file to explore potentially suspicious
+                    activity and discover useful insights.
+                </p>
+            </div>
+
+
+            <div class="workspace">
+
+                <!-- UPLOAD CARD -->
+                <div class="upload-card">
+
+                    <div class="card-top">
+                        <span class="card-icon">
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                        </span>
+
+                        <span class="step-label">STEP 01</span>
+                    </div>
+
+                    <h3>Upload Your Log File</h3>
+
+                    <p class="muted">
+                        Select a file from your computer or drag it below.
+                    </p>
+
+                    <form id="uploadForm">
+
+                        <label for="logFile" class="drop-zone" id="dropZone">
+
+                            <span class="upload-icon">
+                                <i class="fa-solid fa-file-arrow-up"></i>
+                            </span>
+
+                            <strong id="fileTitle">
+                                Drop your log file here
+                            </strong>
+
+                            <span id="fileDescription">
+                                or click to browse files
+                            </span>
+
+                            <div class="file-types">
+                                <span>.TXT</span>
+                                <span>.LOG</span>
+                                <span>.CSV</span>
+                            </div>
+
+                            <input type="file"
+                                   id="logFile"
+                                   accept=".txt,.log,.csv"
+                                   required>
+
+                        </label>
+
+                        <div class="selected-file" id="selectedFile">
+                            <i class="fa-solid fa-file-lines"></i>
+                            <span id="fileName">No file selected</span>
+                        </div>
+
+                        <button type="submit"
+                                class="button button-primary analyze-button"
+                                id="analyzeButton">
+
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            Analyze Security Logs
+
+                            <i class="fa-solid fa-arrow-right button-arrow"></i>
+
+                        </button>
+
+                        <p class="upload-note">
+                            <i class="fa-solid fa-lock"></i>
+                            Local preview only · Maximum size: 10 MB
+                        </p>
+
+                    </form>
+
+                </div>
+
+
+                <!-- SAMPLE LOG CARD -->
+                <div class="info-card">
+
+                    <div class="info-top">
+                        <div>
+                            <span class="section-label">SMART ANALYSIS</span>
+                            <h3>What we look for</h3>
+                        </div>
+
+                        <span class="info-icon">
+                            <i class="fa-solid fa-fingerprint"></i>
+                        </span>
+                    </div>
+
+                    <div class="sample-log">
+
+                        <div class="sample-log-header">
+                            <span class="sample-dot"></span>
+                            Example Server Log
+                            <span class="sample-tag">SAMPLE</span>
+                        </div>
+
+                        <code>
+                            2025-04-29 14:23:01<br>
+                            192.168.1.10 [ERROR]<br>
+                            Failed login attempt for admin
+                        </code>
+
+                        <div class="warning-box">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+
+                            <div>
+                                <strong>Potential warning</strong>
+                                <small>
+                                    Repeated failures may require investigation.
+                                </small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="check-list">
+
+                        <div class="check-item">
+                            <span class="check-icon green">
+                                <i class="fa-solid fa-user-lock"></i>
+                            </span>
+
+                            <div>
+                                <strong>Failed Login Detection</strong>
+                                <small>Find repeated authentication failures.</small>
+                            </div>
+                        </div>
+
+                        <div class="check-item">
+                            <span class="check-icon purple">
+                                <i class="fa-solid fa-network-wired"></i>
+                            </span>
+
+                            <div>
+                                <strong>IP Activity Analysis</strong>
+                                <small>Review unusual network activity.</small>
+                            </div>
+                        </div>
+
+                        <div class="check-item">
+                            <span class="check-icon orange">
+                                <i class="fa-solid fa-bell"></i>
+                            </span>
+
+                            <div>
+                                <strong>Security Alerts</strong>
+                                <small>Highlight events matching detection rules.</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="features-section container" id="features">
+
+            <div class="section-heading">
+                <span class="section-label">MADE FOR CLARITY</span>
+
+                <h2>
+                    Security made
+                    <span class="gradient-text">simpler.</span>
+                </h2>
+
+                <p>Everything you need to understand your log data.</p>
+            </div>
+
+            <div class="features-grid">
+
+                <article class="feature-card feature-green">
+                    <span class="feature-icon">
+                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    </span>
+
+                    <span class="feature-number">01</span>
+
+                    <h3>Analyze Logs</h3>
+
+                    <p>
+                        Process server logs and extract useful
+                        information about system activity.
+                    </p>
+                </article>
+
+                <article class="feature-card feature-purple">
+                    <span class="feature-icon">
+                        <i class="fa-solid fa-shield-virus"></i>
+                    </span>
+
+                    <span class="feature-number">02</span>
+
+                    <h3>Detect Suspicious Activity</h3>
+
+                    <p>
+                        Flag repeated login failures and unusual
+                        patterns that need investigation.
+                    </p>
+                </article>
+
+                <article class="feature-card feature-orange">
+                    <span class="feature-icon">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </span>
+
+                    <span class="feature-number">03</span>
+
+                    <h3>Visualize Insights</h3>
+
+                    <p>
+                        Transform raw logs into clear summaries,
+                        charts, and readable reports.
+                    </p>
+                </article>
+
+                <article class="feature-card feature-pink">
+                    <span class="feature-icon">
+                        <i class="fa-solid fa-lock"></i>
+                    </span>
+
+                    <span class="feature-number">04</span>
+
+                    <h3>Improve Awareness</h3>
+
+                    <p>
+                        Understand potential security issues
+                        and prioritize suspicious events.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about-section container" id="about">
+
+            <span class="about-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </span>
+
+            <div class="about-content">
+                <h2>
+                    Small details.
+                    <span class="gradient-text">Stronger security.</span>
+                </h2>
+
+                <p>
+                    CyberShield is a Python-based cybersecurity project
+                    designed to make log analysis easier through
+                    clear visualizations and understandable alerts.
+                </p>
+            </div>
+
+            <a href="#analyzer" class="button button-primary">
+                Get Started
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#" class="footer-logo">
+            <i class="fa-solid fa-shield-halved"></i>
+            Cyber<span>Shield</span>
+        </a>
+
+        <p>Made with <span class="heart">♥</span> and Python.</p>
+
+        <span class="footer-note">
+            Security starts with awareness.
+        </span>
+
+    </footer>
+
+<!-- Chart.js: interactive security charts -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- Your existing JavaScript -->
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
